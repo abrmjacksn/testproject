@@ -1,0 +1,16 @@
+<html>
+
+  <head>
+      <title> My Homepage!</h1>
+  </head>
+    <body>
+      <h1> welcome to my page! </h1>
+      <p> This is my homepage about my furry telegrams !</p>
+      <img src ="./pic.png">
+      <ul>
+        <li> A list</li>
+        <li> With items</li>
+      </ul>
+      <p> Here is a <a <img src="https://e7.pngegg.com/pngimages/442/125/png-clipart-kevin-james-paul-blart-mall-cop-film-series-cinema-cop-miscellaneous-police-officer-thumbnail.png" alt="Paul Blart: Mall Cop Film Shopping Centre Detroit Rock City ..."/> link</a> to something cool!</p>
+    </body>
+  </html>
